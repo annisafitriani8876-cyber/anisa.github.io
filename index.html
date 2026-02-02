@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Branding - anisa </title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .portfolio {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .portfolio-item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            flex: 1 1 300px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://via.placeholder.com/150" alt="Foto Profil" class="profile-img"> <!-- Ganti dengan URL foto Anda -->
+        <h1> Anisa Fitriani </h1>
+        <p>[Jabatan atau Tagline, e.g., "Web Developer & Designer"]</p>
+        <button onclick="scrollToSection('about')">Pelajari Lebih Lanjut</button>
+    </header>
+
+    <section id="about">
+        <h2>Tentang Saya</h2>
+        <p>[Bio singkat Anda, e.g., "Saya adalah seorang profesional di bidang teknologi dengan pengalaman 5 tahun dalam pengembangan web. Saya suka menciptakan solusi inovatif dan membantu orang lain."]</p>
+    </section>
+
+    <section id="portfolio">
+        <h2>Portofolio</h2>
+        <div class="portfolio">
+            <div class="portfolio-item">
+                <h3>Proyek 1</h3>
+                <p>Deskripsi proyek pertama Anda.</p>
+                <a href="[Link ke proyek]">Lihat Proyek</a>
+            </div>
+            <div class="portfolio-item">
+                <h3>Proyek 2</h3>
+                <p>Deskripsi proyek kedua Anda.</p>
+                <a href="[Link ke proyek]">Lihat Proyek</a>
+            </div>
+            <!-- Tambahkan lebih banyak item sesuai kebutuhan -->
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Kontak</h2>
+        <p>Email:annisafitriani8876@gmail.com</p>
+        <p>LinkedIn: [link linkedin]</p>
+        <p>GitHub: [link github]</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 [Nama Anda]. Semua hak dilindungi.</p>
+    </footer>
+
+    <script>
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
